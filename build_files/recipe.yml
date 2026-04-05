@@ -1,0 +1,11 @@
+name: sleeper-bazzite
+description: Custom SteamOS for 2014 MacBook Air
+base-image: ghcr.io/ublue-os/bazzite-deck
+image-flavor: intel
+modules:
+  - type: rpm-ostree
+    install:
+      - broadcom-wl      # Fixed Wi-Fi
+      - akmod-wl         
+      - mbpfan           # Keeps it cool
+      - btop             # Monitoring
